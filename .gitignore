@@ -1,0 +1,5 @@
+vendor/
+*.sqlite
+*.db
+.env
+.DS_Store
