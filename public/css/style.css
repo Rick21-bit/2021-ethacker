@@ -1,0 +1,23 @@
+body {
+    background: #f8f9fa;
+}
+
+.jumbotron {
+    background: linear-gradient(135deg, #343a40, #007bff);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hint {
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.footer {
+    margin-top: 50px;
+}
