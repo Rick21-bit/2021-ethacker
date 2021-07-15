@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: ethacker-2021
+    env: php
+    buildCommand: ""
+    startCommand: "php -S 0.0.0.0:$PORT"
+    repo: https://github.com/Rick21-bit/2021-ethacker.git
+    branch: main
